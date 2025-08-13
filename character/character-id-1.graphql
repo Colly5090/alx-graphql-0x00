@@ -1,0 +1,12 @@
+# This query retrieves the character with ID 1 and fetches its details.
+
+query {
+  character(id: 1) {
+    id
+    name
+    status
+    species
+    type
+    gender
+  }
+}
